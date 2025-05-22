@@ -1,4 +1,4 @@
-**# Pagina de Contacto**
+# Pagina de Contacto
 ## Correo:
 * 322030215@upjr.edu.mx
 ## Pagina:
