@@ -1,7 +1,7 @@
-# Pagina de Contacto
-Correo:
+**# Pagina de Contacto**
+**## Correo:**
 * 322030215@upjr.edu.mx
-Pagina:
+**## Pagina:**
 * www.upjr.edu.mx
-Redes Sociales:
+**## Redes Sociales:**
 * https://www.facebook.com/IRT.UPJR/
